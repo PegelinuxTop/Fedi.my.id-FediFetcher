@@ -11,6 +11,6 @@
   "backfill-with-context": 0,
   "backfill-mentioned-users": 0,
   "remember-users-for-hours": 336,
-  "http-timeout": 10,
+  "http-timeout": 11,
   "on-done": "https://hc-ping.com/10235708-31f4-434f-945c-2b298c9c1f23"
 }
