@@ -2,13 +2,10 @@
   "server": "fedi.my.id",
   "max-followings": 50,
   "max-followers": 50,
-  "home-timeline-length": 500,
-  "reply-interval-in-hours": 48,
   "from-notifications": 10,
-  "max-bookmarks": 20,
-  "max-favourites": 20,
   "max-follow-requests": 10,
   "remember-users-for-hours": 336,
   "http-timeout": 11,
+  "backfill-with-context": 0,
   "on-done": "https://hc-ping.com/10235708-31f4-434f-945c-2b298c9c1f23"
 }
